@@ -1,0 +1,12 @@
+Le marché de l’art rassemble des acteurs aux profils très divers : artistes, galeries, maisons de vente, courtiers, institutions, collectionneurs, commissaires et critiques. 
+ 
+Les galeries représentent une partie des artistes, qu’elles se partagent traditionnellement selon des critères géographiques. Elles se scindent entre les galeries « locales » et celles qui ont réussi à suivre l’internationalisation du marché de l’art en ouvrant des antennes dans plusieurs villes. Les vendeurs comptent aussi les maisons de vente, au premier titre desquelles se trouvent Christie’s et Sotheby’s, ainsi que de nouvelles plateformes rassemblant un panel de galeries, comme Artsy, Artspace ou Artsper. Enfin, il y a les courtiers qui ont un rôle important dans un marché plus officieux. 
+ 
+Les institutions, avec les commissaires et les critiques, sont des canaux de légitimation de la cote de l’artiste. Depuis peu, les réseaux sociaux viennent alimenter l’aura de l’œuvre ou de l’artiste via des communautés plus ou moins spécialisées. 
+ 
+Les acheteurs couvrent un spectre large, allant du simple amateur au collectionneur averti, mêlant des préoccupations émotionnelles, d’investissement et de statut social. Les nouvelles institutions (musées, fondations) qui essaiment sur la planète (plus de 700 par an) et souhaitent apposer leur signature sur la carte, déroulent depuis une dizaine d’année une énergique politique d’acquisition. La financiarisation du marché a également pour conséquence l’arrivée des gestionnaires de fortune. 
+ 
+La cote d’un artiste repose sur un délicat équilibre entre ces divers acteurs. Cependant, le marché de l’art se caractérise par la position dominante d’un nombre réduit de collectionneurs, eux-mêmes souvent propriétaires de galeries, maisons de vente et institutions et qui ont un poids prépondérant dans la définition de la valeur de l'œuvre. Parallèlement à ces faiseurs de marché, on compte nombre de collectionneurs qui au contraire souhaiteraient conserver l’anonymat, tout en suivant ces tendances. Leur intérêt financier est de suivre le consensus. En agissant ainsi, ils le renforcent. 
+ 
+L’enjeu des galeries, courtiers et maisons de vente est de prôner leurs artistes auprès des faiseurs de marchés et d'assurer la discrétion de ceux qui souhaitent que leurs investissements restent confidentiels, tout en garantissant la traçabilité des œuvres et des transactions financières.
+_Fréderic Laffy et Lætitia Maffei_
